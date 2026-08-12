@@ -1,0 +1,598 @@
+/* ==========================================
+   TENSES MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .tenses-hero {
+        padding: 60px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .stats-grid,
+    .timeline-box,
+    .tense-info-grid,
+    .why-grid,
+    .tense-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tense-card {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 25px;
+    }
+
+    .chart-table {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .chart-table table {
+        min-width: 650px;
+    }
+
+    .ask-ai-card {
+        padding: 40px 20px;
+    }
+
+    .ask-ai-card h2 {
+        font-size: 28px;
+    }
+
+}
+/* ==========================
+TENSES HERO
+========================== */
+
+.tenses-hero{
+padding:90px 0;
+}
+
+.hero-wrapper{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+}
+
+.hero-image img{
+max-width:100%;
+width:500px;
+}
+
+.hero-tag{
+display:inline-block;
+background:#eef5ff;
+color:#2563eb;
+padding:8px 18px;
+border-radius:30px;
+font-weight:600;
+margin-bottom:20px;
+}
+
+.hero-text h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:1.1rem;
+color:#555;
+line-height:1.8;
+}
+
+.hero-badges{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+margin:30px 0;
+}
+
+.hero-badges span{
+background:#f5f7fb;
+padding:10px 18px;
+border-radius:30px;
+font-weight:600;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+/* ==========================
+STATS
+========================== */
+
+.stats{
+padding:70px 0;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.stat-card{
+background:#fff;
+border-radius:18px;
+padding:30px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.stat-card h2{
+color:#2563eb;
+font-size:2.5rem;
+}
+
+.stat-card p{
+margin-top:10px;
+}
+
+/* ==========================
+TIMELINE
+========================== */
+
+.timeline{
+padding:90px 0;
+}
+
+.timeline-box{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:50px;
+}
+
+.time-card{
+background:#fff;
+border-radius:18px;
+padding:35px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.time-card i{
+font-size:40px;
+color:#2563eb;
+margin-bottom:20px;
+}
+
+.time-card h3{
+margin-bottom:15px;
+}
+
+.time-card p{
+color:#666;
+line-height:1.7;
+}
+
+.what-is-tense,
+.why-tense,
+.tenses-chart{
+
+padding:90px 0;
+
+
+}
+
+.tense-info-grid,
+.why-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+
+margin-top:50px;
+
+
+}
+
+.info-card,
+.why-card{
+
+background:#fff;
+
+padding:35px;
+
+border-radius:18px;
+
+text-align:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+
+}
+
+.info-card i,
+.why-card i{
+
+font-size:42px;
+
+color:#2563eb;
+
+margin-bottom:20px;
+
+
+}
+
+.chart-table{
+
+overflow-x:auto;
+
+margin-top:50px;
+
+
+}
+
+.chart-table table{
+
+width:100%;
+
+border-collapse:collapse;
+
+background:#fff;
+
+border-radius:18px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+
+}
+
+.chart-table th{
+
+background:#2563eb;
+
+color:white;
+
+padding:18px;
+
+
+}
+
+.chart-table td{
+
+padding:18px;
+
+text-align:center;
+
+border-bottom:1px solid #eee;
+
+
+}
+
+.chart-table tr:hover{
+
+background:#f8fbff;
+
+
+}
+
+
+.present-tenses{
+
+padding:90px 0;
+
+
+}
+
+.tense-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:35px;
+
+margin-top:50px;
+
+
+}
+
+.tense-card{
+
+background:#fff;
+
+padding:35px;
+
+border-radius:18px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+
+}
+
+.tense-card h3{
+
+color:#2563eb;
+
+margin-bottom:10px;
+
+
+}
+
+.urdu{
+
+display:inline-block;
+
+background:#eef5ff;
+
+color:#2563eb;
+
+padding:6px 15px;
+
+border-radius:20px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+
+}
+
+.tense-card h4{
+
+margin-top:20px;
+
+
+}
+
+.tense-card code{
+
+display:block;
+
+background:#f5f5f5;
+
+padding:12px;
+
+border-radius:10px;
+
+margin-top:10px;
+
+
+}
+
+.tense-card ul{
+
+margin-top:15px;
+
+padding-left:20px;
+
+
+}
+
+.tense-card li{
+
+margin-bottom:10px;
+
+
+}
+
+.tip{
+
+margin-top:25px;
+
+background:#eef7ff;
+
+padding:15px;
+
+border-left:5px solid #2563eb;
+
+border-radius:10px;
+
+
+}
+
+
+.past-tenses{
+
+padding:90px 0;
+
+background:#f8fbff;
+
+
+}
+/* ===========================
+ASK CHATGPT
+=========================== */
+
+.ask-ai{
+
+padding:90px 20px;
+
+
+}
+
+.ask-ai-card{
+
+max-width:900px;
+
+margin:auto;
+
+background:#ffffff;
+
+border-radius:20px;
+
+padding:60px 40px;
+
+text-align:center;
+
+box-shadow:0 20px 40px rgba(0,0,0,.08);
+
+border:1px solid #e5e7eb;
+
+
+}
+
+.ask-badge{
+
+display:inline-block;
+
+background:#dbeafe;
+
+color:#2563eb;
+
+padding:8px 18px;
+
+border-radius:30px;
+
+font-size:14px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+
+}
+
+.ask-ai-card h2{
+
+font-size:38px;
+
+color:#2563eb;
+
+margin-bottom:20px;
+
+
+}
+
+.ask-ai-card p{
+
+font-size:17px;
+
+color:#555;
+
+line-height:1.9;
+
+
+}
+
+.ask-features{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:15px;
+
+margin:40px 0;
+
+
+}
+
+.ask-features div{
+
+background:#f8fafc;
+
+padding:18px;
+
+border-radius:12px;
+
+font-weight:600;
+
+
+}
+
+.ask-btn{
+
+display:inline-block;
+
+margin-top:15px;
+
+background:#2563eb;
+
+color:#fff;
+
+text-decoration:none;
+
+padding:16px 40px;
+
+border-radius:10px;
+
+font-size:18px;
+
+font-weight:600;
+
+transition:.3s;
+
+
+}
+
+.ask-btn:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-3px);
+
+
+}
+
+.small-note{
+
+margin-top:30px;
+
+color:#777;
+
+font-size:15px;
+
+
+}
+/* ==========================================
+   TENSES - FINAL MOBILE FIX
+========================================== */
+
+@media (max-width: 600px) {
+
+    .tense-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        max-width: 100%;
+        gap: 25px;
+    }
+
+    .tense-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .tense-card code {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        box-sizing: border-box;
+    }
+
+    .tense-card p,
+    .tense-card li,
+    .tense-card h3,
+    .tense-card h4 {
+        overflow-wrap: anywhere;
+    }
+
+}

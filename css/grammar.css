@@ -1,0 +1,392 @@
+/* ==========================================
+   GRAMMAR PAGE
+   English For Beginners
+========================================== */
+
+/* ==========================
+   GRAMMAR INTRO
+========================== */
+
+.grammar-intro {
+    padding: 60px 0;
+}
+
+.grammar-intro h2 {
+    font-size: 2rem;
+    color: var(--dark);
+    margin-bottom: 20px;
+}
+
+.grammar-intro p {
+    max-width: 800px;
+    color: var(--text);
+    line-height: 1.9;
+    font-size: 1.05rem;
+}
+
+.grammar-intro .urdu-note {
+    margin-top: 20px;
+    background: #eff6ff;
+    padding: 15px 20px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 10px;
+}
+
+/* ==========================
+   GRAMMAR LEARNING PATH
+========================== */
+
+.grammar-path {
+    padding: 80px 0;
+}
+
+.path-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.path-card {
+    padding: 30px;
+    border-radius: 16px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.path-card:hover {
+    transform: translateY(-6px);
+}
+
+.path-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.path-card span {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    margin: 10px 0 20px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    color: #fff;
+    font-weight: bold;
+}
+
+.path-card h3 {
+    margin-bottom: 15px;
+    color: var(--dark);
+}
+
+.path-card p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* ==========================
+   PARTS OF SPEECH
+========================== */
+
+.parts-of-speech {
+    padding: 80px 0;
+}
+
+.parts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.part-card {
+    padding: 30px;
+    border-radius: 16px;
+    border-top: 5px solid var(--primary-color);
+}
+
+.part-number {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.part-card h3 {
+    margin-bottom: 15px;
+    color: var(--dark);
+}
+
+.part-card p {
+    margin-bottom: 12px;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+.remember {
+    margin-top: 20px;
+    background: #eff6ff;
+    padding: 12px;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+/* ==========================
+   ENGLISH ALPHABET
+========================== */
+
+.alphabet {
+    padding: 80px 0;
+}
+
+.alphabet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.alphabet-card {
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.alphabet-card h3 {
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.alphabet-card p {
+    font-size: 1.3rem;
+    line-height: 2;
+    letter-spacing: 3px;
+}
+
+.alphabet-note {
+    background: #eff6ff;
+    padding: 25px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 12px;
+}
+
+/* ==========================
+   SENTENCE STRUCTURE
+========================== */
+
+.sentence-structure {
+    padding: 80px 0;
+}
+
+.sentence-box {
+    background: #eff6ff;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.formula {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-top: 15px;
+}
+
+.example-box {
+    padding: 30px;
+    border-radius: 16px;
+    margin-top: 40px;
+}
+
+.example-box span {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.example-box ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.example-box li {
+    margin-bottom: 10px;
+}
+
+/* ==========================
+   GRAMMAR QUICK REFERENCE
+========================== */
+
+.quick-reference {
+    padding: 80px 0;
+}
+
+.quick-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.quick-card {
+    padding: 25px;
+    border-radius: 16px;
+    border-top: 4px solid var(--primary-color);
+}
+
+.quick-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.quick-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.quick-card li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.quick-card li:last-child {
+    border-bottom: none;
+}
+
+.remember-box {
+    margin-top: 40px;
+    background: #eff6ff;
+    padding: 25px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 12px;
+}
+
+/* ==========================
+   GRAMMAR TABLES
+========================== */
+
+.grammar-table,
+.chart-table {
+    overflow-x: auto;
+    margin-top: 40px;
+}
+
+.grammar-table table,
+.chart-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.grammar-table th,
+.chart-table th {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 16px;
+}
+
+.grammar-table td,
+.chart-table td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.grammar-table tr:hover,
+.chart-table tr:hover {
+    background: #f8fbff;
+}
+
+/* ==========================
+   GRAMMAR MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+    .path-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .parts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .alphabet-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .grammar-intro,
+    .grammar-path,
+    .parts-of-speech,
+    .alphabet,
+    .sentence-structure,
+    .quick-reference {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .path-grid,
+    .parts-grid,
+    .alphabet-grid,
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .grammar-intro h2 {
+        font-size: 1.7rem;
+    }
+
+    .grammar-intro p {
+        font-size: 0.95rem;
+        line-height: 1.75;
+    }
+
+    .part-card,
+    .path-card,
+    .alphabet-card,
+    .example-box,
+    .quick-card {
+        padding: 24px 20px;
+    }
+
+    .alphabet-card p {
+        font-size: 1.05rem;
+        letter-spacing: 2px;
+    }
+
+    .sentence-box {
+        padding: 25px 18px;
+    }
+
+    .formula {
+        font-size: 1.15rem;
+        overflow-wrap: anywhere;
+    }
+
+    .grammar-table,
+    .chart-table {
+        overflow-x: auto;
+    }
+
+    .grammar-table table,
+    .chart-table table {
+        min-width: 600px;
+    }
+}

@@ -1,0 +1,285 @@
+/*==================================
+ADVANCED HERO
+==================================*/
+
+.advanced-hero{
+
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+padding:100px 20px;
+
+text-align:center;
+
+color:#fff;
+
+}
+
+.page-badge{
+
+display:inline-block;
+
+padding:10px 22px;
+
+background:rgba(255,255,255,.15);
+
+border:1px solid rgba(255,255,255,.25);
+
+border-radius:50px;
+
+font-size:14px;
+
+font-weight:600;
+
+margin-bottom:25px;
+
+backdrop-filter:blur(8px);
+
+}
+
+.advanced-hero h1{
+
+font-size:56px;
+
+margin-bottom:20px;
+
+}
+
+.advanced-hero p{
+
+max-width:900px;
+
+margin:auto;
+
+font-size:19px;
+
+line-height:2;
+
+opacity:.95;
+
+}
+
+.advanced-hero .page-buttons{
+
+margin-top:40px;
+
+}
+
+/*==================================
+QUICK LINKS
+==================================*/
+
+.quick-links{
+
+padding:80px 20px;
+
+background:#f8fafc;
+
+}
+
+.quick-links h2{
+
+text-align:center;
+
+font-size:38px;
+
+margin-bottom:45px;
+
+color:#1e293b;
+
+}
+
+.quick-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+gap:22px;
+
+}
+
+.quick-grid a{
+
+background:#fff;
+
+padding:22px;
+
+border-radius:14px;
+
+text-decoration:none;
+
+color:#1e293b;
+
+font-weight:600;
+
+box-shadow:0 8px 22px rgba(0,0,0,.08);
+
+transition:.3s;
+
+border:2px solid transparent;
+
+}
+
+.quick-grid a:hover{
+
+transform:translateY(-6px);
+
+border-color:#2563eb;
+
+color:#2563eb;
+
+}
+
+/*==================================
+RESPONSIVE
+==================================*/
+
+@media(max-width:768px){
+
+.advanced-hero{
+
+padding:80px 20px;
+
+}
+
+.advanced-hero h1{
+
+font-size:40px;
+
+}
+
+.advanced-hero p{
+
+font-size:16px;
+
+}
+
+.quick-links h2{
+
+font-size:30px;
+
+}
+
+}
+/*==================================
+Vocabulary Table
+==================================*/
+
+.vocab-table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:15px;
+
+}
+
+.vocab-table th{
+
+background:#2563eb;
+
+color:#fff;
+
+padding:12px;
+
+font-size:15px;
+
+}
+
+.vocab-table td{
+
+padding:12px;
+
+border-bottom:1px solid #e5e7eb;
+
+}
+
+.vocab-table tr:nth-child(even){
+
+background:#f8fafc;
+
+}
+/*==================================
+ASK CHATGPT
+==================================*/
+
+.ask-ai{
+
+padding:90px 20px;
+
+}
+
+.ask-ai-box{
+
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+padding:60px 40px;
+
+border-radius:20px;
+
+text-align:center;
+
+color:#fff;
+
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+.ask-ai-box h2{
+
+font-size:42px;
+
+margin-bottom:20px;
+
+}
+
+.ask-ai-box p{
+
+max-width:850px;
+
+margin:auto;
+
+line-height:2;
+
+}
+
+.ai-list{
+
+max-width:650px;
+
+margin:30px auto;
+
+text-align:left;
+
+line-height:2;
+
+}
+
+.ai-list li{
+
+margin-bottom:10px;
+
+}
+
+.ask-ai .page-buttons{
+
+margin-top:35px;
+
+}
+
+@media(max-width:768px){
+
+.ask-ai-box{
+
+padding:40px 25px;
+
+}
+
+.ask-ai-box h2{
+
+font-size:32px;
+
+}
+
+}

@@ -1,0 +1,682 @@
+/*====================================
+WHY VOCABULARY
+====================================*/
+/*====================================
+VOCABULARY HERO
+====================================*/
+
+.vocabulary-hero{
+
+    padding:90px 0;
+
+    background:#f8fbff;
+
+}
+
+.hero-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    align-items:center;
+
+    gap:60px;
+
+}
+
+.hero-tag{
+
+    display:inline-block;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+.hero-content h1{
+
+    font-size:3.2rem;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+    color:#0f172a;
+
+}
+
+.hero-content h1 span{
+
+    color:#2563eb;
+
+}
+
+.hero-content p{
+
+    font-size:1.05rem;
+
+    color:#555;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-bottom:40px;
+
+}
+
+.btn-primary{
+
+    display:inline-block;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:14px 30px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    background:#1d4ed8;
+
+}
+
+.btn-secondary{
+
+    display:inline-block;
+
+    border:2px solid #2563eb;
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+    padding:14px 30px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-secondary:hover{
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+.hero-stats{
+
+    display:flex;
+
+    gap:40px;
+
+}
+
+.hero-stats div{
+
+    text-align:center;
+
+}
+
+.hero-stats h3{
+
+    font-size:2rem;
+
+    color:#2563eb;
+
+    margin-bottom:5px;
+
+}
+
+.hero-stats span{
+
+    color:#666;
+
+    font-size:.95rem;
+
+}
+
+.hero-image{
+
+    text-align:center;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:500px;
+
+}
+
+/*==========================
+Responsive
+==========================*/
+
+@media(max-width:992px){
+
+    .hero-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-stats{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    .hero-image{
+
+        margin-top:40px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero-content h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .btn-primary,
+
+    .btn-secondary{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+}
+
+.why-vocabulary{
+
+    padding:90px 0;
+
+    background:#f8fbff;
+
+}
+
+.why-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+.why-card{
+
+    background:#fff;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.why-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.why-card i{
+
+    font-size:45px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+.why-card h3{
+
+    margin-bottom:15px;
+
+}
+
+.why-card p{
+
+    color:#666;
+
+    line-height:1.7;
+
+}
+
+/*====================================
+VOCABULARY CATEGORIES
+====================================*/
+
+.categories{
+
+    padding:90px 0;
+
+}
+
+.category-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    margin-top:50px;
+
+}
+
+.category-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:30px 20px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    color:#222;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    border:2px solid transparent;
+
+}
+
+.category-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#2563eb;
+
+}
+
+.category-card i{
+
+    font-size:42px;
+
+    color:#2563eb;
+
+    margin-bottom:18px;
+
+}
+
+.category-card h3{
+
+    margin-bottom:10px;
+
+}
+
+.category-card span{
+
+    color:#666;
+
+    font-size:.95rem;
+
+}
+/*====================================
+VOCABULARY TABLE
+====================================*/
+
+.vocabulary-section{
+
+    padding:80px 0;
+
+}
+
+.vocabulary-table{
+
+    overflow-x:auto;
+
+    margin-top:35px;
+
+}
+
+.vocabulary-table table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#fff;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+.vocabulary-table th{
+
+    background:#2563eb;
+
+    color:#fff;
+
+    padding:14px;
+
+}
+
+.vocabulary-table td{
+
+    padding:12px;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.vocabulary-table tr:nth-child(even){
+
+    background:#f8fbff;
+
+}
+
+.remember-box{
+
+    margin-top:20px;
+
+    background:#fff8db;
+
+    border-left:5px solid #f4b400;
+
+    padding:15px 20px;
+
+    border-radius:8px;
+
+}
+/* NEXT PAGE */
+
+.next-page{
+
+    padding:80px 20px;
+
+    text-align:center;
+
+    background:#f8fbff;
+
+    border-top:1px solid #e5e7eb;
+
+}
+
+.next-page h2{
+
+    margin-bottom:15px;
+
+    color:#2563eb;
+
+}
+
+.next-page p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    color:#555;
+
+}
+
+.next-btn{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:14px 35px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.next-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+
+}
+/* ===========================
+ASK CHATGPT
+=========================== */
+
+.ask-ai{
+
+    padding:90px 20px;
+
+}
+
+.ask-ai-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:60px 40px;
+
+    text-align:center;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+
+    border:1px solid #e5e7eb;
+
+}
+
+.ask-badge{
+
+    display:inline-block;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+.ask-ai-card h2{
+
+    font-size:38px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+.ask-ai-card p{
+
+    font-size:17px;
+
+    color:#555;
+
+    line-height:1.9;
+
+}
+
+.ask-features{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:15px;
+
+    margin:40px 0;
+
+}
+
+.ask-features div{
+
+    background:#f8fafc;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+}
+
+.ask-btn{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.ask-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+
+}
+
+.small-note{
+
+    margin-top:30px;
+
+    color:#777;
+
+    font-size:15px;
+
+}
+/* ==========================================
+   VOCABULARY MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .ask-features {
+        grid-template-columns: 1fr;
+    }
+
+}

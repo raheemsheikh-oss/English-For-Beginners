@@ -1,0 +1,255 @@
+/*==================================
+WORD BANK HERO
+==================================*/
+
+.wordbank-hero{
+
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+padding:100px 20px;
+
+text-align:center;
+
+color:#fff;
+
+}
+
+.wordbank-hero h1{
+
+font-size:56px;
+
+margin:20px 0;
+
+}
+
+.wordbank-hero p{
+
+max-width:900px;
+
+margin:auto;
+
+font-size:19px;
+
+line-height:2;
+
+opacity:.95;
+
+}
+
+.page-badge{
+
+display:inline-block;
+
+padding:10px 22px;
+
+background:rgba(255,255,255,.15);
+
+border:1px solid rgba(255,255,255,.25);
+
+border-radius:50px;
+
+font-size:14px;
+
+font-weight:600;
+
+backdrop-filter:blur(8px);
+
+}
+
+.wordbank-hero .page-buttons{
+
+margin-top:40px;
+
+}
+
+/*==================================
+QUICK LINKS
+==================================*/
+
+.quick-links{
+
+padding:80px 20px;
+
+background:#f8fafc;
+
+}
+
+.quick-links h2{
+
+text-align:center;
+
+font-size:38px;
+
+margin-bottom:40px;
+
+color:#1e293b;
+
+}
+
+.quick-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+}
+
+.quick-grid a{
+
+background:#fff;
+
+padding:18px;
+
+text-decoration:none;
+
+color:#1e293b;
+
+border-radius:14px;
+
+font-weight:600;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+transition:.3s;
+
+border:2px solid transparent;
+
+}
+
+.quick-grid a:hover{
+
+transform:translateY(-5px);
+
+border-color:#2563eb;
+
+color:#2563eb;
+
+}
+
+@media(max-width:768px){
+
+.wordbank-hero h1{
+
+font-size:40px;
+
+}
+
+.wordbank-hero p{
+
+font-size:16px;
+
+}
+
+.quick-links h2{
+
+font-size:30px;
+
+}
+
+}
+/*==================================
+Accordion
+==================================*/
+
+.accordion{
+
+margin-top:30px;
+
+}
+
+.accordion-btn{
+
+width:100%;
+
+background:#2563eb;
+
+color:#fff;
+
+border:none;
+
+padding:18px 22px;
+
+font-size:18px;
+
+font-weight:700;
+
+border-radius:12px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.accordion-btn:hover{
+
+background:#1d4ed8;
+
+}
+
+.accordion-btn span{
+
+font-size:15px;
+
+opacity:.9;
+
+}
+
+.accordion-content{
+
+display:none;
+
+background:#fff;
+
+padding:20px;
+
+border-radius:0 0 12px 12px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+/* ===========================
+SEARCH BOX
+=========================== */
+
+.word-search{
+margin:25px 0;
+}
+
+.word-search input{
+
+width:100%;
+
+padding:14px 18px;
+
+border:2px solid #2196F3;
+
+border-radius:10px;
+
+font-size:16px;
+
+background:#fff;
+
+color:#333;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.word-search input:focus{
+
+border-color:#0d6efd;
+
+box-shadow:0 0 10px rgba(13,110,253,.25);
+
+}
